@@ -1,5 +1,61 @@
-# CakePHP 3
+# --- general ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+DerivedData
+Icon
+.DS_Store
+.AppleDouble
+.LSOverride
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+._*
+*.swp
+*~
+*.o
+.nfs*
 
+# --- Editor, IDE ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+\#*#
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- PHP ---
+*.log
+*.cache
+*.phpunit.result.cache
+/vendor/
+
+# --- WordPress ---
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/plugins/hello.php
+wp-content/plugins/akismet/
+
+# --- Drupal ---
+sites/*/files/
+sites/*/private/
+sites/*/settings.php
+
+# --- CakePHP 3 ---
 /vendor/*
 /config/app.php
 
@@ -17,9 +73,32 @@
 /logs/*
 !/logs/empty
 
-# CakePHP 2
-
+# --- CakePHP 2 ---
 /app/tmp/*
 /app/Config/core.php
 /app/Config/database.php
 /vendors/*
+
+# --- temporary, build, cache ---
+cache/
+tmp/
+temp/
+dist/
+build/
+
+# --- DB, log, backup files ---
+*.sql
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+
+# --- other ---
+*.zip
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.tgz
+*.txz
+*.rar
+*.7z
